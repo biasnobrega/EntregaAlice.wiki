@@ -3,7 +3,7 @@
 **Curso:** Ciência da Computação  
 **Disciplina:** Projeto de Software  
 **Professora:** Ana Claudia Rossi  
-**Projeto:** Alice
+**Projeto:** Projeto de Animação - Alice
 
 | Integrante | RA |
 |---|---|
